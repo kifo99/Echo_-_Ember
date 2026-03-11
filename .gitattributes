@@ -1,0 +1,25 @@
+# Unity text files (normalize line endings)
+*.cs text eol=lf
+*.shader text eol=lf
+*.txt text
+*.json text
+*.asmdef text
+*.meta text
+
+# Binary files (do NOT change line endings)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.fbx binary
+*.prefab binary
+*.unity binary
+*.mat binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.tga binary
+*.exr binary
+*.psd binary
+*.anim binary
+*.controller binary
+*.asset binary
